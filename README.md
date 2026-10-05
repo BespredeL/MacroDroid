@@ -13,6 +13,18 @@ Each macro is stored in its own folder with:
 - The macro file (for direct import)
 - A dedicated `README.md` with full instructions and features
 
+> ## ❤️ Your support means a lot to me
+>
+> I want to sincerely thank everyone who uses my macros, leaves a ⭐, shares feedback, or simply takes the time to check out my projects.
+>
+> **Your support is incredibly important to me!**
+>
+> It gives me motivation and inspiration to keep creating, experimenting, and making new things.
+>
+> Even the smallest gesture of support can make a big difference.
+>
+> **Thank you! ❤️**
+
 ---
 
 ## 📦 Macro List
