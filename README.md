@@ -37,6 +37,25 @@ Remote control your Android device via Telegram.
 
 ---
 
+### 🤖 [Telegram Secretary](./TelegramSecretary/)
+
+AI-powered automatic replies for selected private Telegram chats using a connected Telegram Business Bot.
+
+- 🤖 AI replies from your personal Telegram account
+- 💬 Supports selected private chats
+- ⏱️ Configurable delay before AI response
+- 🛑 Manual reply takes priority
+- 🌐 Automatic language detection
+- 📝 Multilingual customizable prompts
+- 🚫 No conversation history storage
+- 🔗 Automatic MacroDroid webhook registration
+
+📄 **[Detailed Description →](./TelegramSecretary/README.md)**
+
+📲 **[Macro Link](https://templates.macrodroid.com/view/32229)**
+
+---
+
 ### 🔦 [Shake Flashlight](./ShakeFlashlight/)
 
 Turn on your flashlight by simply shaking your phone in low-light conditions.
