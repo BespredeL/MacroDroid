@@ -100,6 +100,26 @@ This macro is designed for parental monitoring - it collects the following data 
 
 ---
 
+### 👵 [Grandma Mode](./GrandmaMode/)
+
+Helps make an Android smartphone easier and safer to use for elderly family members, preventing accidental changes to important settings and helping them stay connected.
+
+- 🔊 Helps prevent accidental volume reduction
+- 🔕 Prevents accidental activation of Silent Mode
+- 🔄 Protects preferred screen rotation settings
+- 🔋 Voice reminder when battery reaches 30%
+- ✉️ Reads incoming SMS messages aloud
+- 📍 Sends device location when receiving an SMS containing "Where are you?"
+- 📞 Automatically answers calls from a configured trusted number and enables speakerphone
+- ✈️ Optional protection against Airplane Mode and GPS changes (requires additional setup)
+- 🌍 Multi-language support
+
+📄 **[Detailed Description →](./GrandmaMode/README.md)**
+
+📲 **[Macro Link](https://templates.macrodroid.com/view/32932)**
+
+---
+
 ### 💡 [Wake PC](./WakePC/)
 
 This macro allows you to turn on a computer or any other device in your local network using Wake-on-LAN (WoL).
