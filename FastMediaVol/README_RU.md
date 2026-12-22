@@ -10,7 +10,9 @@
 
 Зажми **Volume Down**, чтобы мгновенно выключить звук медиа, и **Volume Up**, чтобы восстановить предыдущий уровень громкости.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/31466)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/31466)** ·
+📥 **[Скачать макрос](./Fast_Media_Vol.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

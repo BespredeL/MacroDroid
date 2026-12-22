@@ -10,7 +10,9 @@
 
 Shake the device to open a contact selection menu, choose the information you want to share, and display the corresponding QR code.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/31634)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/31634)** ·
+📥 **[Download macros](./ShakeContacts.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

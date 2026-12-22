@@ -9,7 +9,9 @@
 **This macro helps protect elderly or vulnerable people from phone scams, especially when attackers call and send confirmation codes (e.g., from
 banks) at the same time.**
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/25801)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/25801)** ·
+📥 **[Download macros](./AntiScamProtector.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

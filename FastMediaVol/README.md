@@ -10,7 +10,9 @@
 
 Mute media instantly with a long press of Volume Down and restore the previously saved volume with a long press of Volume Up.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/31466)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/31466)** ·
+📥 **[Download macros](./Fast_Media_Vol.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

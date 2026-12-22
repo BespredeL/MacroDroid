@@ -8,7 +8,9 @@
 
 Автоматически пропускает рекламу в YouTube и YouTube Shorts.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27954)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27954)** ·
+📥 **[Скачать макрос](./AutoSkip_YouTube_Ads.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

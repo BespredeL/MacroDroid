@@ -11,7 +11,9 @@
 A powerful and flexible Telegram bot designed for remote interaction with your Android device using [MacroDroid](https://www.macrodroid.com/). Whether
 you need a basic tracker, notification forwarder, or a full-featured remote control panel - this setup is for you.
 
-📲 **[Link to Macro](https://templates.macrodroid.com/view/25355)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/25355)** ·
+📥 **[Download macros](./Simple_Telegram_Bot.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

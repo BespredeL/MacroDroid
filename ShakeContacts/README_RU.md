@@ -10,7 +10,9 @@
 
 Встряхни устройство, выбери нужную контактную информацию и покажи соответствующий QR-код для сканирования.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/31634)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/31634)** ·
+📥 **[Скачать макрос](./ShakeContacts.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

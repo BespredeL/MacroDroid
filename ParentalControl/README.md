@@ -9,7 +9,9 @@
 **This macro is designed for **parental monitoring** - it collects the following data from a child’s device and sends it securely to the parent’s
 device.**
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/30796)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/30796)** ·
+📥 **[Download macros](./Parental_Control.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

@@ -12,7 +12,9 @@
 Достаточно подключиться к той же Wi-Fi сети, указать MAC-адрес и broadcast-адрес устройства - и MacroDroid отправит специальный *Magic Packet*,
 который запустит устройство.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27708)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27708)** ·
+📥 **[Скачать макрос](./Wake_PC.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

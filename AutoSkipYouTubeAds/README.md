@@ -8,7 +8,9 @@
 
 Automatically skips YouTube ads in regular videos and Shorts.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/27954)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/27954)** ·
+📥 **[Download macros](./AutoSkip_YouTube_Ads.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

@@ -43,9 +43,9 @@ Remote control your Android device via Telegram.
 - 🗂️ Save media, documents, and text notes
 - 🌍 Multilingual interface support
 
-📄 **[Detailed Description →](./SimpleTelegramBot/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/25355)**
+📂 **[Source code](./SimpleTelegramBot/)** ·
+📄 **[Documentation](./SimpleTelegramBot/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/25355)**
 
 ---
 
@@ -62,9 +62,9 @@ AI-powered automatic replies for selected private Telegram chats using a connect
 - 🚫 No conversation history storage
 - 🔗 Automatic MacroDroid webhook registration
 
-📄 **[Detailed Description →](./TelegramSecretary/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/32229)**
+📂 **[Source code](./TelegramSecretary/)** ·
+📄 **[Documentation](./TelegramSecretary/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/32229)**
 
 ---
 
@@ -77,9 +77,9 @@ Turn on your flashlight by simply shaking your phone in low-light conditions.
 - 📏 Requires proximity sensor to be clear
 - ⚙️ Fully configurable shake sensitivity
 
-📄 **[Detailed Description →](./ShakeFlashlight/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/134)**
+📂 **[Source code](./ShakeFlashlight/)** ·
+📄 **[Documentation](./ShakeFlashlight/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/134)**
 
 ---
 
@@ -94,15 +94,16 @@ This macro is designed for parental monitoring - it collects the following data 
 - 📶 Wi-Fi connection history
 - 🌍 Multi-language support via `langs` variable
 
-📄 **[Detailed Description →](./ParentalControl/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/30796)**
+📂 **[Source code](./ParentalControl/)** ·
+📄 **[Documentation](./ParentalControl/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/30796)**
 
 ---
 
 ### 👵 [Grandma Mode](./GrandmaMode/)
 
-Helps make an Android smartphone easier and safer to use for elderly family members, preventing accidental changes to important settings and helping them stay connected.
+Helps make an Android smartphone easier and safer to use for elderly family members, preventing accidental changes to important settings and helping
+them stay connected.
 
 - 🔊 Helps prevent accidental volume reduction
 - 🔕 Prevents accidental activation of Silent Mode
@@ -114,9 +115,9 @@ Helps make an Android smartphone easier and safer to use for elderly family memb
 - ✈️ Optional protection against Airplane Mode and GPS changes (requires additional setup)
 - 🌍 Multi-language support
 
-📄 **[Detailed Description →](./GrandmaMode/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/32932)**
+📂 **[Source code](./GrandmaMode/)** ·
+📄 **[Documentation](./GrandmaMode/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/32932)**
 
 ---
 
@@ -131,9 +132,9 @@ that powers it on.
 - 📡 Ability to wake the device from other macros or widgets
 - 🔧 Customizable MAC address and network segment settings
 
-📄 **[Detailed Description →](./WakePC/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/27708)**
+📂 **[Source code](./WakePC/)** ·
+📄 **[Documentation](./WakePC/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/27708)**
 
 ---
 
@@ -149,9 +150,9 @@ Automatically skips YouTube ads in videos and Shorts.
 - ⚡ Temporary screen scan optimization for better detection
 - ⚙️ Uses MacroDroid UI Interaction accessibility service
 
-📄 **[Detailed Description →](./AutoSkipYouTubeAds/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/27954)**
+📂 **[Source code](./AutoSkipYouTubeAds/)** ·
+📄 **[Documentation](./AutoSkipYouTubeAds/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/27954)**
 
 ---
 
@@ -164,9 +165,9 @@ This macro automatically records any unauthorized access attempt and collects ke
 - 🎥 Records 30 seconds of video from the front camera.
 - 🔔 After successful unlocking, it shows a violation notification.
 
-📄 **[Detailed Description →](./IntruderCam/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/27640)**
+📂 **[Source code](./IntruderCam/)** ·
+📄 **[Documentation](./IntruderCam/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/27640)**
 
 ---
 
@@ -181,9 +182,9 @@ Protects against phone call scams that use simultaneous SMS with confirmation co
 - 🔄 Reinforces warning with repeated dialog
 - 🌍 Multi-language support via `langs` variable
 
-📄 **[Detailed Description →](./AntiScamProtector/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/25801)**
+📂 **[Source code](./AntiScamProtector/)** ·
+📄 **[Documentation](./AntiScamProtector/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/25801)**
 
 ---
 
@@ -202,9 +203,9 @@ Access and manage your device files directly from a browser - fully local, no cl
 - 🌍 Multi-language support
 - 🔐 Works over local network (Wi-Fi / hotspot)
 
-📄 **[Detailed Description →](./RemoteFilemanager/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/29850)**
+📂 **[Source code](./RemoteFilemanager/)** ·
+📄 **[Documentation](./RemoteFilemanager/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/29850)**
 
 ---
 
@@ -221,9 +222,9 @@ Quickly share contact information and social profiles using QR codes.
 - 💾 Save QR codes locally
 - 🌍 Multi-language interface
 
-📄 **[Detailed Description →](./ShakeContacts/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/31634)**
+📂 **[Source code](./ShakeContacts/)** ·
+📄 **[Documentation](./ShakeContacts/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/31634)**
 
 ---
 
@@ -238,11 +239,16 @@ Quickly mute and restore media volume using the hardware volume buttons.
 - ⚡ Fast hardware button control
 - 🌍 Multi-language status messages
 
-📄 **[Detailed Description →](./FastMediaVol/README.md)**
-
-📲 **[Macro Link](https://templates.macrodroid.com/view/31466)**
+📂 **[Source code](./FastMediaVol/)** ·
+📄 **[Documentation](./FastMediaVol/README.md)** ·
+📲 **[MacroDroid Store](https://templates.macrodroid.com/view/31466)**
 
 ---
+
+## 🌐 Find My Macros
+
+- 📦 [Browse all macros on GitHub](https://github.com/BespredeL/MacroDroid)
+- 📲 [Browse all my macros in MacroDroid Store](https://templates.macrodroid.com/user/94)
 
 > ℹ️ More macros coming soon - stay tuned for updates.
 

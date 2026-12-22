@@ -10,7 +10,9 @@
 
 This macro automatically records any unauthorized access attempt and collects key evidence.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/27640)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/27640)** ·
+📥 **[Download macros](./IntruderCam.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

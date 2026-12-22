@@ -8,7 +8,9 @@
 
 **Макрос MacroDroid, который помогает сделать использование смартфона пожилыми родственниками проще и безопаснее.** Он защищает от случайного изменения важных настроек, напоминает о зарядке, зачитывает сообщения вслух и позволяет доверенному человеку запросить местоположение устройства.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/32932)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/32932)** ·
+📥 **[Скачать макрос](./Grandma_mode.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

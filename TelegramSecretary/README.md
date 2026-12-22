@@ -12,7 +12,9 @@ This MacroDroid macro connects a **Telegram Business Bot** to your Telegram acco
 
 The macro works like a personal secretary: when a new message arrives, it waits for a configurable amount of time so you can reply yourself. If you do not respond, the AI generates a short, natural reply and sends it through the connected Business Bot.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/32229)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/32229)** ·
+📥 **[Download macros](./Telegram_Secretary.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

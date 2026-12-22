@@ -9,7 +9,9 @@
 **Этот макрос включает фонарик при встряхивании телефона, если соблюдены определённые условия. Идеально подходит для использования в темноте, когда
 нужно быстро осветить пространство, не разблокируя экран.**
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/134)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/134)** ·
+📥 **[Скачать макрос](./Flashlight.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

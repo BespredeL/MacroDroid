@@ -12,7 +12,9 @@ This macro allows you to power on your computer or any other device on the local
 Simply connect to the same Wi-Fi network, enter the device’s MAC and broadcast address - and MacroDroid will send a special *Magic Packet* to wake it
 up.
 
-📲 **[Link to Macro](https://templates.macrodroid.com/view/27708)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/27708)** ·
+📥 **[Download macros](./Wake_PC.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

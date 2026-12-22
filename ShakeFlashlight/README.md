@@ -8,7 +8,9 @@
 
 **This macro turns on the flashlight when you shake your phone - perfect for quick lighting in the dark without unlocking your screen.**
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/134)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/134)** ·
+📥 **[Download macros](./Flashlight.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

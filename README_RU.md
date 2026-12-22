@@ -43,9 +43,9 @@
 - 🗂️ Сохранение медиа, документов и заметок
 - 🌍 Многоязычный интерфейс
 
-📄 **[Подробное описание →](./SimpleTelegramBot/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/25355)**
+📂 **[Исходный код](./SimpleTelegramBot/)** ·
+📖 **[Описание и инструкция](./SimpleTelegramBot/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/25355)**
 
 ---
 
@@ -62,9 +62,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 🚫 История переписки не сохраняется
 - 🔗 Автоматическая регистрация Webhook в MacroDroid
 
-📄 **[Подробное описание →](./TelegramSecretary/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/32229)**
+📂 **[Исходный код](./TelegramSecretary/)** ·
+📖 **[Описание и инструкция](./TelegramSecretary/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/32229)**
 
 ---
 
@@ -77,9 +77,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 📏 Датчик приближения должен быть свободен
 - ⚙️ Возможность настройки чувствительности встряхивания
 
-📄 **[Подробнее →](./ShakeFlashlight/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/134)**
+📂 **[Исходный код](./ShakeFlashlight/)** ·
+📖 **[Описание и инструкция](./ShakeFlashlight/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/134)**
 
 ---
 
@@ -94,9 +94,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 📶 Историю Wi-Fi подключений
 - 🌍 Легкий перевод через переменную `langs`
 
-📄 **[Подробное описание →](./ParentalControl/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27550)**
+📂 **[Исходный код](./ParentalControl/)** ·
+📖 **[Описание и инструкция](./ParentalControl/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27550)**
 
 ---
 
@@ -114,9 +114,9 @@ AI-автоответчик для выбранных личных чатов Te
 - ✈️ Дополнительная защита от включения авиарежима и отключения GPS (требуется настройка)
 - 🌍 Поддержка нескольких языков
 
-📄 **[Подробное описание →](./GrandmaMode/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/32932)**
+📂 **[Исходный код](./GrandmaMode/)** ·
+📖 **[Описание и инструкция](./GrandmaMode/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/32932)**
 
 ---
 
@@ -131,9 +131,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 📡 Возможность пробуждать устройство из других макросов или виджетов
 - 🔧 Поддержка пользовательских настроек MAC-адреса и сетевого сегмента
 
-📄 **[Подробное описание →](./WakePC/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27708)**
+📂 **[Исходный код](./WakePC/)** ·
+📖 **[Описание и инструкция](./WakePC/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27708)**
 
 ---
 
@@ -149,9 +149,9 @@ AI-автоответчик для выбранных личных чатов Te
 - ⚡ Временная оптимизация сканирования экрана для точного обнаружения
 - ⚙️ Использует службу специальных возможностей MacroDroid UI Interaction
 
-📄 **[Подробное описание →](./AutoSkipYouTubeAds/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27954)**
+📂 **[Исходный код](./AutoSkipYouTubeAds/)** ·
+📖 **[Описание и инструкция](./AutoSkipYouTubeAds/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27954)**
 
 ---
 
@@ -164,9 +164,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 🎥 Записывает 30 секунд видео с фронтальной камеры.
 - 🔔 После успешной разблокировки показывает уведомление о нарушении.
 
-📄 **[Подробное описание →](./IntruderCam/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27640)**
+📂 **[Исходный код](./IntruderCam/)** ·
+📖 **[Описание и инструкция](./IntruderCam/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27640)**
 
 ---
 
@@ -182,9 +182,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 🔄 Повторный показ окна для усиления эффекта
 - 🌍 Легкий перевод через переменную `langs`
 
-📄 **[Подробнее →](./AntiScamProtector/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/25801)**
+📂 **[Исходный код](./AntiScamProtector/)** ·
+📖 **[Описание и инструкция](./AntiScamProtector/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/25801)**
 
 ---
 
@@ -203,9 +203,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 🌍 Поддержка нескольких языков
 - 🔐 Работа в локальной сети (Wi-Fi / hotspot)
 
-📄 **[Подробнее →](./RemoteFilemanager/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/29850)**
+📂 **[Исходный код](./RemoteFilemanager/)** ·
+📖 **[Описание и инструкция](./RemoteFilemanager/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/29850)**
 
 ---
 
@@ -222,9 +222,9 @@ AI-автоответчик для выбранных личных чатов Te
 - 💾 Локальное сохранение QR-кодов
 - 🌍 Многоязычный интерфейс
 
-📄 **[Подробнее →](./ShakeContacts/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/31634)**
+📂 **[Исходный код](./ShakeContacts/)** ·
+📖 **[Описание и инструкция](./ShakeContacts/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/31634)**
 
 ---
 
@@ -239,11 +239,16 @@ AI-автоответчик для выбранных личных чатов Te
 - ⚡ Быстрое управление аппаратными кнопками
 - 🌍 Многоязычные сообщения
 
-📄 **[Подробнее →](./FastMediaVol/README_RU.md)**
-
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/31466)**
+📂 **[Исходный код](./FastMediaVol/)** ·
+📖 **[Описание и инструкция](./FastMediaVol/README.md)** ·
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/31466)**
 
 ---
+
+## 🌐 Мои макросы
+
+- 📦 [Все макросы на GitHub](https://github.com/BespredeL/MacroDroid)
+- 📲 [Все макросы в магазине MacroDroid](https://templates.macrodroid.com/user/94)
 
 > ℹ️ Новые макросы будут добавляться - следите за обновлениями.
 

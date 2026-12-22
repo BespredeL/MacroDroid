@@ -10,7 +10,9 @@
 
 Access and manage your device files directly from a browser - fully local, no cloud required.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/29850)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/29850)** ·
+📥 **[Download macros](./Remote_Filemanager.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

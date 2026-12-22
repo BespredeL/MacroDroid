@@ -9,7 +9,9 @@
 **Этот макрос помогает защитить близких от мошенников, которые совершают звонки и одновременно присылают SMS с кодами подтверждения (например,
 банковскими).**
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/25801)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/25801)** ·
+📥 **[Скачать макрос](./AntiScamProtector.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

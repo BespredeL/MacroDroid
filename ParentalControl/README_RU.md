@@ -8,7 +8,9 @@
 
 **Макрос предназначен для **родительского контроля**. Он собирает данные с устройства ребёнка, передавая их на устройство родителя.**
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/30796)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/30796)** ·
+📥 **[Скачать макрос](./Parental_Control.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

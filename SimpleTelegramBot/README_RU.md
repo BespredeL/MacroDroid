@@ -11,7 +11,9 @@
 Мощный Telegram-бот для удалённого управления Android-устройством с помощью [MacroDroid](https://www.macrodroid.com/). Отлично подходит как для
 трекера, так и для полноценной панели управления.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/25355)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/25355)** ·
+📥 **[Скачать макрос](./Simple_Telegram_Bot.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

@@ -12,7 +12,9 @@
 
 Макрос работает как личный секретарь: когда приходит новое сообщение, он некоторое время ждёт, чтобы вы могли ответить самостоятельно. Если вы не отвечаете, AI генерирует короткий естественный ответ и отправляет его через подключённого Business Bot.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/32229)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/32229)** ·
+📥 **[Скачать макрос](./Telegram_Secretary.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

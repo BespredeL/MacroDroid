@@ -10,7 +10,9 @@
 
 Этот макрос автоматически фиксирует любые попытки несанкционированного доступа и собирает ключевые доказательства.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/27640)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/27640)** ·
+📥 **[Скачать макрос](./IntruderCam.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

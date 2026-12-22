@@ -10,7 +10,9 @@
 
 Позволяет управлять файлами устройства через браузер - полностью локально, без облака.
 
-📲 **[Ссылка на макрос](https://templates.macrodroid.com/view/29850)** | 👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Открыть в MacroDroid](https://templates.macrodroid.com/view/29850)** ·
+📥 **[Скачать макрос](./Remote_Filemanager.macro)** ·
+👤 **[Все макросы BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 

@@ -8,7 +8,9 @@
 
 **A MacroDroid macro designed to make a smartphone easier and safer to use for elderly family members.** It helps prevent accidental changes to important settings, reminds the user to charge the phone, reads messages aloud and lets a trusted contact check the device's location.
 
-📲 **[Macro Link](https://templates.macrodroid.com/view/32932)** | 👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
+📲 **[Open in MacroDroid](https://templates.macrodroid.com/view/32932)** ·
+📥 **[Download macros](./Grandma_mode.macro)** ·
+👤 **[All macros by BespredeL](https://templates.macrodroid.com/user/94)**
 
 ---
 
