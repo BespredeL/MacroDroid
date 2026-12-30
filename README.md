@@ -263,10 +263,16 @@ Quickly mute and restore media volume using the hardware volume buttons.
 
 ---
 
-## 💬 Feedback & Contributions
+## 💬 Community & Feedback
 
-Have suggestions, found a bug, or created your own version?
-Feel free to open issues or submit a pull request.
+Have a question, idea, found a bug, or want to contribute?
+
+Here are a few ways to get involved:
+
+- 💬 [Join GitHub Discussions](https://github.com/BespredeL/MacroDroid/discussions) — ask questions, share ideas, and exchange experiences.
+- 🐛 [Report a bug](https://github.com/BespredeL/MacroDroid/issues) — let me know if something isn't working as expected.
+- 🔧 [Submit a Pull Request](https://github.com/BespredeL/MacroDroid/pulls) — contribute improvements or share your modifications.
+- 📧 [Contact me](mailto:hello@bespredel.name) — get in touch directly.
 
 ---
 
@@ -286,8 +292,3 @@ It’s perfect for:
 ## ❤️ Support
 
 If the macros were useful, give them a ⭐ star and share the repository!
-
----
-
-📣 **Questions? Ideas?**
-Feel free to start a discussion or contact via Email [hello@bespredel.name](mailto:hello@bespredel.name).
